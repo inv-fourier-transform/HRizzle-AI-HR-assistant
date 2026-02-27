@@ -1,0 +1,9 @@
+[project]
+name = "HRizzle | AI-Powered HR Assistant"
+version = "0.1.0"
+description = "MCP-based HR automation tool that streamlines employee onboarding, leave management, and equipment requests."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.18.0",
+]
